@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+pymupdf
+opencv-python-headless
+pillow
+numpy
+pytesseract
+rapidfuzz
+scikit-learn
+httpx
+pytest
+# optional (better OCR, heavy): paddlepaddle paddleocr
